@@ -45,7 +45,7 @@ Once you have added as many shows as you would like for now (I usually do a mont
 
 For example, if you did all the shows for October 2021, you could have a PR with a title such as `Old Shows: October 2021`. I would prefer if you added more info in the bigger box below, such as any difficulties you encountered or maybe something funny you found in a VOD.
 
-## Conclusion
+# Conclusion
 
 If you have trouble following this, please ping me in [the LTT discord](https://discord.gg/ltt).
 
