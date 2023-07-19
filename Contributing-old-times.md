@@ -2,7 +2,7 @@
 If you would like to help the project by adding older times to the list, here is what you'll need
 
 * A floatplane subscription
-* Being a bit comfortable editing a `.js` file (it's mostly copy-paste, don't worry)
+* Being a bit comfortable editing a `.ts` (typescript) file (it's mostly copy-paste, don't worry)
 
 # Let's get started
 
