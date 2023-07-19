@@ -47,7 +47,7 @@ For example, if you did all the shows for October 2021, you could have a PR with
 
 # Conclusion
 
-If you have trouble following this, please ping me in [the LTT discord](https://discord.gg/ltt).
+If you have trouble following this, feel free to ping me in [the LTT discord](https://discord.gg/ltt).
 
 My discord username is `ajgeiss0702` (no hash/discriminator).
 
